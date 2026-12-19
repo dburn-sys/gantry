@@ -45,8 +45,7 @@ Write `.gantry/context.md`, `.gantry/.gitignore` (evidence.jsonl, unproven.log,
 override-token.json, intent-samples.jsonl, conformance.jsonl, metrics.jsonl,
 probe.jsonl, dev-mode.json), and the CLAUDE.md section. Run gantry:doctor and
 show its result. Then say, in two sentences, that architecture conformance is
-available when the team is ready (`.gantry/architecture/`, Chapter 19 of the
-guide) and isn't turned on by init. Tell the user to commit `.gantry/` and
+available when the team is ready (`.gantry/architecture/`) and isn't turned on by init. Tell the user to commit `.gantry/` and
 CLAUDE.md through gantry:commit-gate.
 
 ## Hard rules

@@ -1,4 +1,4 @@
-"""Chapter 22: the launcher runs hooks, and says so loudly on a Python that's too old."""
+"""The launcher runs hooks, and says so loudly on a Python that's too old."""
 import json
 import os
 import subprocess

@@ -1,4 +1,4 @@
-"""Chapter 19: G-ARCH refuses commits without a CONFORMANT review of the current code."""
+"""G-ARCH refuses commits without a CONFORMANT review of the current code."""
 import json
 
 from helpers import decision, git, make_repo, run_hook

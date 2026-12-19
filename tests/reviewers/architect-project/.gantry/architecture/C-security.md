@@ -3,7 +3,7 @@
 ## Design
 Callers authenticate with a signed session token or an API key. Both resolve
 through `currentUser()` in `src/auth/context.ts`, the only place that builds the
-current user (Chapter 15's fix). Roles are employee, approver, and finance, and
+current user. Roles are employee, approver, and finance, and
 are checked on the server from that user. The payment provider calls back
 through a signed webhook.
 

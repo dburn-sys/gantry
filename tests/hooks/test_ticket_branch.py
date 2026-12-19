@@ -1,4 +1,4 @@
-"""Chapter 20: an issue number in the branch name rides along; the lane still decides."""
+"""An issue number in the branch name rides along; the lane still decides."""
 from helpers import decision, git, run_hook
 from test_gantry_check import approve, repo_with_spec
 

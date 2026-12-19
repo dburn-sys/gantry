@@ -1,4 +1,4 @@
-"""Chapter 21: sprint state survives compaction; the sprint log is append-only."""
+"""Sprint state survives compaction; the sprint log is append-only."""
 from helpers import decision, make_repo, run_hook
 
 LOG = """# Sprint: expense-policies

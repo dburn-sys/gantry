@@ -1,4 +1,4 @@
-"""Chapter 15: the intent hint. One row per real message, with the lane we want.
+"""The intent hint. One row per real message, with the lane we want.
 
 When you tune the keyword lists, add every miss here first, then change the
 lists until the whole table passes.

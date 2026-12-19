@@ -1,7 +1,7 @@
 # Reviewer test results
 
 Run with `RUNS=1 python agents/tests/run_reviewer.py <reviewer>`. Each line is a
-single pass; the release checklist (Chapter 22) runs three.
+single pass; the release checklist runs three.
 
 | Reviewer | Planted | Clean | Misses | False alarms (final pass) |
 | --- | --- | --- | --- | --- |

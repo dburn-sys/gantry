@@ -1,4 +1,4 @@
-"""Chapter 18: hooks follow a subagent into its git worktree."""
+"""Hooks follow a subagent into its git worktree."""
 from helpers import decision, git, run_hook
 from test_evidence import setup_repo
 

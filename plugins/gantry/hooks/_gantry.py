@@ -51,7 +51,7 @@ def gantry_root(data: dict) -> Path | None:
 
 
 def uninitialized_repo(data: dict) -> Path | None:
-    """Chapter 23 (ADR-0010): with GANTRY_REQUIRED=1 from managed settings, a git
+    """(ADR-0010) With GANTRY_REQUIRED=1 from managed settings, a git
     repository with no .gantry/ is uninitialized, not dormant. Returns its top
     folder, or None (not required, not a git repo, or already initialized)."""
     if os.environ.get("GANTRY_REQUIRED") != "1" or gantry_root(data) is not None:
@@ -111,7 +111,7 @@ def warn_and_allow(check: str, exc: BaseException) -> None:
           f"allowed without checking."})
 
 
-WOULD_DENY: list[str] = []      # Chapter 24: refusals a gate in warn mode didn't make
+WOULD_DENY: list[str] = []      # refusals a gate in warn mode didn't make
 
 
 def warn_gates() -> set[str]:
@@ -270,7 +270,7 @@ def runs_on(root: Path, branch: str) -> list[dict]:
     return [r for r in ledger_records(root) if r.get("branch") == branch]
 
 
-# ---- Chapter 14: overrides and hash-chained logs ------------------------------
+# ---- Overrides and hash-chained logs ------------------------------
 
 GATES = {"G-MAIN", "G-FORCE", "G-SECRET", "G-HARNESS", "G-EVIDENCE", "G-SPEC", "G-FIX",
          "G-CHORE", "G-LANE", "G-SPIKE", "G-REFACTOR", "G-MIGRATION", "G-FINDINGS",
@@ -341,7 +341,7 @@ def deny_unless_overridden(root: Path, gate: str, reason: str) -> None:
 
 
 def record_metric(root: Path, event: dict) -> None:
-    """Chapter 22: one local line per gate decision, for /gantry:stats. Never fails a hook."""
+    """One local line per gate decision, for /gantry:stats. Never fails a hook."""
     try:
         with (state_dir(root) / "metrics.jsonl").open("a", encoding="utf-8") as f:
             f.write(json.dumps({"at": now_iso(), **event}) + "\n")
@@ -350,7 +350,7 @@ def record_metric(root: Path, event: dict) -> None:
 
 
 def dev_mode(root: Path, data: dict) -> bool:
-    """Chapter 22: maintainer dev mode needs both keys: GANTRY_DEV=1 from the human's
+    """Maintainer dev mode needs both keys: GANTRY_DEV=1 from the human's
     shell, and `gantry dev on because ...` typed in this session."""
     if os.environ.get("GANTRY_DEV") != "1":
         return False
@@ -361,7 +361,7 @@ def dev_mode(root: Path, data: dict) -> bool:
         return False
 
 
-# --- Chapter 19: architecture conformance -------------------------------------
+# --- Architecture conformance -------------------------------------
 
 SECTION_FILES = {"A": "A-services.md", "B": "B-data.md", "C": "C-security.md",
                  "D": "D-ai.md", "E": "E-cloud.md"}

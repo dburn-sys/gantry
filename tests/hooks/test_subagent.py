@@ -1,4 +1,4 @@
-"""Chapter 18: only the main session commits."""
+"""Only the main session commits."""
 import json
 
 import pytest

@@ -1,4 +1,4 @@
-"""Chapter 22: the doctor's live fire proves the Bash hook runs, once."""
+"""The doctor's live fire proves the Bash hook runs, once."""
 import subprocess
 import sys
 

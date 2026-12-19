@@ -1,4 +1,4 @@
-"""Chapter 13: lanes."""
+"""Lanes."""
 import json
 from helpers import decision, git, make_repo, run_hook
 

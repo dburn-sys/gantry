@@ -50,7 +50,7 @@ def changes_status_line(path: Path, tool: str, inp: dict) -> bool:
 
 
 def check_lane_gates(root: Path, path: Path, config: dict) -> None:
-    """Chapters 12 and 13: what each lane needs before source can change."""
+    """What each lane needs before source can change."""
     source = is_source(path, root, config)
     branch = current_branch(root)
     lane = lane_of(branch)

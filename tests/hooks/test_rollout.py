@@ -1,4 +1,4 @@
-"""Chapter 24: warn-only mode, and the version note that leads to /gantry:repair."""
+"""Warn-only mode, and the version note that leads to /gantry:repair."""
 import json
 
 from helpers import HOOKS, decision, make_repo, run_hook

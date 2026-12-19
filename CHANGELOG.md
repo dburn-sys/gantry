@@ -8,7 +8,7 @@
   session's folder, where Gantry was dormant, so it skipped that repo's gates.
   The Bash hook now checks every folder the command runs git in. Likewise, a
   Write or Edit to an absolute path is judged by the repository the file is in.
-  Found when a commit in the book's companion repo went through ungated this way.
+  Found when a commit went through ungated this way.
 
 ## 1.2.0 (2026-07-20)
 
@@ -75,4 +75,4 @@ All twelve reviewers: 0 misses, 0 false alarms on their test sets (66 cases,
 one run each; see `tests/reviewers/RESULTS.md`).
 
 ## 0.x
-Chapters 3 to 21 of the book; one tag per chapter (`ch03` to `ch21`).
+Early development, before the first release.

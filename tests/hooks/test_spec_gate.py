@@ -1,4 +1,4 @@
-"""Chapter 12: approvals recorded from the human side, and the spec gate."""
+"""Approvals recorded from the human side, and the spec gate."""
 import json
 from helpers import decision, git, make_repo, run_hook
 

@@ -8,7 +8,7 @@ Every Gantry reviewer is built in seven steps. Each produces a file or a line.
 2. **Draw the scope boundary.** What this reviewer owns, and which reviewer owns
    everything else. Out-of-scope observations go under "Noticed, out of scope".
 3. **Decide when it's dispatched.** Paths or file types. These become the
-   reviewer's row in the review matrix (Chapter 17).
+   reviewer's row in the review matrix.
 4. **Minimal tools.** Read, Grep, Glob. A reviewer never changes anything.
 5. **A severity map for this standpoint.** Examples of CRITICAL, HIGH, MEDIUM,
    and LOW in this reviewer's domain, plus "never a finding".

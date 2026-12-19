@@ -1,4 +1,4 @@
-"""Chapter 18: blocking findings are fixed, or accepted by a person."""
+"""Blocking findings are fixed, or accepted by a person."""
 import json
 
 from helpers import decision

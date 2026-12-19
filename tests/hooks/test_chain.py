@@ -1,4 +1,4 @@
-"""Chapter 14: hash-chained logs show tampering."""
+"""Hash-chained logs show tampering."""
 import sys
 
 from helpers import HOOKS

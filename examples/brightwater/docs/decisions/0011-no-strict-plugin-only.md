@@ -22,7 +22,7 @@ skills or agents.
 ## Consequences
 - Developers keep personal skills and agents. A personal agent named like a Gantry
   reviewer can't fake a conformance record, because Gantry only records verdicts
-  from `gantry:`-scoped agents (Chapter 19).
+  from `gantry:`-scoped agents.
 
 ## Risks
 - A project MCP server could expose tools Gantry doesn't gate. Revisit if one does.

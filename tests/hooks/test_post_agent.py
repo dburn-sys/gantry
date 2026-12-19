@@ -1,4 +1,4 @@
-"""Chapter 19: conformance verdicts are recorded by the hook, from the reviewer's own output."""
+"""Conformance verdicts are recorded by the hook, from the reviewer's own output."""
 import json
 
 import pytest

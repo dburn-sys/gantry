@@ -1,4 +1,4 @@
-"""Chapter 22: status line, metrics and stats, and maintainer dev mode."""
+"""Status line, metrics and stats, and maintainer dev mode."""
 import json
 import subprocess
 import sys

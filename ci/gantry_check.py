@@ -15,7 +15,7 @@ With --base <ref> (the PR's base branch), it also reports whether the PR went
 through Gantry at all: a PR that adds or changes no .gantry/runs/*/report.md is
 "no-gantry-run". That isn't a failure (people may write code by hand); it is
 written to $GITHUB_OUTPUT as no_gantry_run=true so the workflow can label the
-PR and send it to the CI reviewers (Chapter 23, ADR-0012).
+PR and send it to the CI reviewers (ADR-0012).
 """
 import argparse
 import os

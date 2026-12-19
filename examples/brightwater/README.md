@@ -1,4 +1,4 @@
-# Brightwater: making Gantry the only way in (Chapter 23)
+# Brightwater: making Gantry the only way in
 
 A worked example of a company rollout. Brightwater forks Gantry into its own
 marketplace repo, `brightwater/claude-plugins`, and enforces it in three layers.
@@ -20,6 +20,6 @@ Decisions, with reasons: `docs/decisions/0010` to `0012`.
    it, and how long it takes to reach machines.
 
 ## What was checked against a real Claude Code
-When the companion repo was built, this policy's core was installed as a system
+When this repo was built, this policy's core was installed as a system
 `managed-settings.json` on a test machine, with Gantry from a local marketplace:
 see `TESTED.md`.

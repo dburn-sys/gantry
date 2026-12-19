@@ -1,4 +1,4 @@
-"""Chapter 14: committed migrations are read-only."""
+"""Committed migrations are read-only."""
 from helpers import decision, git, run_hook
 from test_override import setup
 

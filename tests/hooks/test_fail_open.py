@@ -1,4 +1,4 @@
-"""Chapter 22: every hook, given junk, warns and exits 0. Never a traceback, never a block."""
+"""Every hook, given junk, warns and exits 0. Never a traceback, never a block."""
 import json
 import os
 import subprocess

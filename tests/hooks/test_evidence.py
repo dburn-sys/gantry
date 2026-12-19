@@ -1,4 +1,4 @@
-"""Chapter 11: the evidence ledger and the commit check."""
+"""The evidence ledger and the commit check."""
 from helpers import decision, git, make_repo, run_hook
 
 

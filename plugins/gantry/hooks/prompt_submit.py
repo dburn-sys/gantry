@@ -16,7 +16,7 @@ DEV = re.compile(r"^\s*gantry dev (on because (.+?)|off)\s*$", re.I | re.S)
 
 
 def handle_dev(root: Path, data: dict, on: bool, reason: str) -> None:
-    """Maintainer dev mode (Chapter 22). The env key comes from the human's shell."""
+    """Maintainer dev mode. The env key comes from the human's shell."""
     import os
     f = root / ".gantry" / "dev-mode.json"
     if not on:

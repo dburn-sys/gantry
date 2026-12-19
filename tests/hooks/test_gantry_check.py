@@ -1,4 +1,4 @@
-"""Chapter 20: gantry-check verifies the paper trail in CI."""
+"""Gantry-check verifies the paper trail in CI."""
 import subprocess
 import sys
 from pathlib import Path

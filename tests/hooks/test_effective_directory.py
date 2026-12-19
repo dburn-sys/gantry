@@ -1,4 +1,4 @@
-"""The gap found while building the companion repo: a command run from outside a
+"""A gap found in real use: a command run from outside a
 Gantry repo, but aimed at one, must meet that repo's gates."""
 import json
 

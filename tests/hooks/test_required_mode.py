@@ -1,4 +1,4 @@
-"""Chapter 23 (ADR-0010): with GANTRY_REQUIRED=1, a repo without .gantry/ is uninitialized."""
+"""(ADR-0010) With GANTRY_REQUIRED=1, a repo without .gantry/ is uninitialized."""
 import json
 
 from helpers import decision, git, make_repo, run_hook

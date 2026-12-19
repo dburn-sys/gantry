@@ -241,7 +241,7 @@ def push_targets(args: list[str]) -> list[str]:
 def effective_dirs(command: str, start: str) -> list[str]:
     """Every folder this command runs git in. `cd other-repo && git commit` from
     outside a Gantry repo must be judged by other-repo, not by where the session
-    happens to be (a gap found while building the book's companion repo)."""
+    happens to be."""
     here = Path(start).expanduser()
     dirs = [str(here)]
     for words in simple_commands(command):

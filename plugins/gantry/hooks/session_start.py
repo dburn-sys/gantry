@@ -39,7 +39,7 @@ def sprint_state(root: Path) -> str:
 
 
 def version_note(root: Path, plugin: Path) -> str:
-    """Chapter 24: say once per session when this repo was set up with an older Gantry."""
+    """Say once per session when this repo was set up with an older Gantry."""
     import json
     try:
         installed = json.loads((plugin / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))["version"]
@@ -61,7 +61,7 @@ def version_note(root: Path, plugin: Path) -> str:
 
 
 def health_note(root: Path) -> str:
-    """Chapter 22: say so when nobody has proved the hooks fire here recently."""
+    """Say so when nobody has proved the hooks fire here recently."""
     import json
     from datetime import datetime, timedelta, timezone
     f = root / ".gantry" / "probe.jsonl"

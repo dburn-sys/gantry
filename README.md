@@ -1,29 +1,36 @@
-# Gantry (companion repo)
+# Gantry
 
-The harness from *Gantry: Building an Agent Harness for Claude Code*, built chapter
-by chapter. Each chapter's checkpoint is a git tag (`ch03` to `ch24`); releases are
-`v<version>` tags.
-
-From Chapter 22 this repository is a Claude Code plugin marketplace:
+An engineering harness for Claude Code: lanes, gates, reviewers, and an audit
+trail. This repository is a Claude Code plugin marketplace:
 
 ```text
 .claude-plugin/marketplace.json   the catalog (marketplace name: gantry-tools)
 plugins/gantry/                   the plugin: what users install
-docs/                             PRD, principles, ADRs, gates
+docs/                             PRD, principles, ADRs, gates, rollout guides
+examples/brightwater/             a worked example of requiring Gantry in an organization
 tests/hooks/                      pytest suite for the hooks
 tests/reviewers/                  reviewer test sets (run with claude -p)
 ci/gantry_check.py                paper-trail check for project CI
 ```
 
-Install it:
+Releases are `v<version>` tags; see `CHANGELOG.md`.
+
+## Install
 
 ```text
-/plugin marketplace add <owner>/gantry
+/plugin marketplace add dburn-sys/gantry
 /plugin install gantry@gantry-tools
 ```
 
-Develop it: `python -m pytest tests/hooks -q`, and load your working copy with
-`claude --plugin-dir plugins/gantry`.
+## Develop
 
-Before Chapter 22, the plugin was the repository root: check out an earlier tag
-and use `claude --plugin-dir <path-to-gantry>`.
+```text
+python -m pytest tests/hooks -q
+claude --plugin-dir plugins/gantry
+```
+
+The plugin's own README (`plugins/gantry/README.md`) covers requirements and use.
+
+## License
+
+MIT. See `LICENSE`.

@@ -1,4 +1,4 @@
-"""Chapter 20: G-PR and G-MERGE, through gh and through the GitHub MCP server."""
+"""G-PR and G-MERGE, through gh and through the GitHub MCP server."""
 import json
 
 import pytest

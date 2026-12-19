@@ -1,4 +1,4 @@
-# Rollout checklist (Chapter 24)
+# Rollout checklist
 
 ## Before the pilot
 1. Fork Gantry into a company marketplace repo. Add your company's standards and review-matrix rows.

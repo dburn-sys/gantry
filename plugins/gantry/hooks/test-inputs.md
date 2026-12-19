@@ -1,4 +1,4 @@
-# Manual hook checks (Chapter 9)
+# Manual hook checks
 
 Run from a repo that has a `.gantry/` folder, on `main`. Each should print a deny.
 

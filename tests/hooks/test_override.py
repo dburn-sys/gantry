@@ -1,4 +1,4 @@
-"""Chapter 14: overrides and finding dispositions."""
+"""Overrides and finding dispositions."""
 import json
 import sys
 from pathlib import Path
