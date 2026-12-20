@@ -198,6 +198,8 @@ def touches_harness(words: list[str]) -> bool:
 def simple_commands(line: str):
     """Split a shell line into word lists on &&, ||, ;, | and newlines."""
     for part in re.split(r"&&|\|\||;|\||\n", line):
+        if os.name == "nt":       # shlex would eat the backslashes of C:\repo\path
+            part = re.sub(r"\\(?=[\w.])", "/", part)
         try:
             words = shlex.split(part)
         except ValueError:
